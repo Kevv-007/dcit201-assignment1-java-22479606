@@ -1,8 +1,7 @@
-    /*
-     * Name: Asare Kevin Sintim
-     * Student ID: 22479606
-     * Question: 1 - Encapsulation
-     */
+        //Name: Asare Kevin Sintim
+        //Student ID: 22479606
+        //Question: 1 - Encapsulation
+
 
     public class MoMoWallet {
 
@@ -86,6 +85,54 @@
 
             return false;
         }
+
+        //changePin method
+        public boolean changePin(String oldPin, String newPin) {
+
+            if (!this.pin.equals(oldPin)) {
+                return false;
+            }
+
+            if (newPin == null || !newPin.matches("\\d{4}")) {
+                return false;
+            }
+
+            this.pin = newPin;
+
+            return true;
+        }
+        //Implement the getters
+        public String getOwnerName() {
+            return ownerName;
+        }
+
+        public String getPhoneNumber() {
+            return phoneNumber;
+        }
+
+        public double getBalance() {
+            return balance;
+        }
+
+        public int getTransactionCount() {
+            return transactionCount;
+        }
+
+        //getMaskedPhone implementation
+        public String getMaskedPhone() {
+            return phoneNumber.substring(0, 3)
+                    + "****"
+                    + phoneNumber.substring(7);
+        }
+
+        //
+        @Override
+        public String toString() {
+            return String.format("%s (%s): GHS %.2f",
+                    ownerName, getMaskedPhone(), balance);
+        }
+
     }
+
 
 

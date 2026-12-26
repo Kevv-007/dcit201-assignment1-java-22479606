@@ -18,7 +18,7 @@
         public MoMoWallet(String ownerName, String phoneNumber, String pin) {
 
             if (phoneNumber == null || !phoneNumber.matches("0\\d{9}")) {
-                throw new IllegalArgumentException("Invalid phone number.");
+                throw new IllegalArgumentException("Phone number must be 10 digits and start with 0.");
             }
 
             if (pin == null || !pin.matches("\\d{4}")) {

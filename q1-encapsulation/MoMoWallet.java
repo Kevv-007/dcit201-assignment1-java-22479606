@@ -33,6 +33,59 @@
             this.withdrawnToday = 0.0;
             this.transactionCount = 0;
         }
+        //Withdraw method
+        public boolean withdraw(double amount, String pin) {
+
+            if (!this.pin.equals(pin)) {
+                return false;
+            }
+
+            if (amount <= 0) {
+                return false;
+            }
+
+            if (amount > balance) {
+                return false;
+            }
+
+            if (withdrawnToday + amount > DAILY_LIMIT) {
+                return false;
+            }
+
+            balance -= amount;
+            withdrawnToday += amount;
+            transactionCount++;
+
+            return true;
+        }
+
+        //Deposit method
+        public boolean deposit(double amount) {
+
+            if (amount <= 0) {
+                return false;
+            }
+
+            balance += amount;
+            transactionCount++;
+
+            return true;
+        }
+
+        //Transfer method
+        public boolean transfer(MoMoWallet to, double amount, String pin) {
+
+            if (to == null || to == this) {
+                return false;
+            }
+
+            if (this.withdraw(amount, pin)) {
+                to.deposit(amount);
+                return true;
+            }
+
+            return false;
+        }
     }
 
 

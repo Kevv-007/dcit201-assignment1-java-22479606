@@ -1,9 +1,7 @@
+    //Name: Asare Kevin Sintim
+    //Student ID: 22479606
+    //Question: 2 - Inheritance
 
-/*
- * Name: [Your Full Name]
- * Student ID: 22479606
- * Question: 2 - Inheritance
- */
 
 public class IntercityBus extends Vehicle {
 

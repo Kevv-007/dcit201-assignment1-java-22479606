@@ -52,9 +52,54 @@ If balance were public, other classes could directly modify it without following
 
 
 ## Question 2: Inheritance
+
+Vehicle
+│
+├── Trotro
+│
+├── Taxi
+│
+└── IntercityBus
+│
+└── VipBus
+
 ### How to Run
+Navigate into the q2-inheritance folder and run:
+
+```bash
+javac *.java
+java VehicleTest
+```
 ### Program Output
+Reg: GR-1234-24 | Capacity: 15 | Route: Madina - Accra
+Fare: GHS 21.00
+
+Reg: GT-5678-23 | Capacity: 4 | A/C: Yes
+Fare: GHS 48.00
+
+Reg: AS-2468-22 | Capacity: 50 | Company: Adom Transport
+Fare: GHS 70.00
+
+Reg: GN-1357-25 | Capacity: 30 | Company: Royal Coaches | Wi-Fi: Yes
+Fare: GHS 135.00
+
+Reg: GW-9012-21 | Capacity: 4 | A/C: No
+Fare: GHS 40.00
+
+Registration: GN-8642-25
+Capacity: 30
+Company: Royal Coaches
+
+Process finished with exit code 0
+
 ### In Your README
+Compiler Error:
+getRegistrationNumber()' cannot override 'getRegistrationNumber()' in 'Vehicle'; overridden method is final
+
+Explanation: 
+The `getRegistrationNumber()` method in the `Vehicle` class was declared using the `final` keyword. In Java, a final method cannot be overridden by subclasses.
+Therefore, when an attempt is made to override this method in the `Taxi` class, the Java compiler generates an error. This ensures that the original implementation in the parent class remains unchanged and preserves the intended behaviour of the method.
+
 
 ## Question 3: Polymorphism
 ### How to Run

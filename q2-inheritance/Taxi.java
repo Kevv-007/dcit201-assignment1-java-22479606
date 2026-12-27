@@ -35,4 +35,5 @@ public class Taxi extends Vehicle {
         return super.getDetails() +
                 " | A/C: " + (airConditioned ? "Yes" : "No");
     }
+
 }

@@ -37,4 +37,10 @@ public class HourlyEmployee extends Employee {
         return "Hourly";
     }
 
+    //New getter HoursWorked
+    public double getHoursWorked() {
+        return hoursWorked;
+    }
+
+
 }

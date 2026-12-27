@@ -1,9 +1,7 @@
 
-/*
- * Name: [Your Full Name]
- * Student ID: 22479606
- * Question: 3 - Polymorphism
- */
+    //Name: Asare Kevin Sintim
+    //Student ID: 22479606
+    //Question: 3 - Polymorphism
 
 public class CommissionEmployee extends Employee {
 
@@ -31,6 +29,11 @@ public class CommissionEmployee extends Employee {
     @Override
     public String getRole() {
         return "Commission";
+    }
+
+    //New getter getTotalSales
+    public double getTotalSales() {
+        return totalSales;
     }
 
 }

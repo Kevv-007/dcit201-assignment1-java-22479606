@@ -1,6 +1,4 @@
-
-
-    //Name: [Your Full Name]
+    //Name: Asare Kevin Sintim
     //Student ID: 22479606
     //Question: 1 - Encapsulation
 

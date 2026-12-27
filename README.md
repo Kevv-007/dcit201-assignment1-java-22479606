@@ -145,8 +145,35 @@ In this project, HourlyEmployee and CommissionEmployee override calculatePay(), 
 
 ## Question 4: Abstraction
 ### How to Run
+Navigate into the q3-polymorphism folder and run:
+
+```bash
+javac *.java
+java NotificationTest
+```
+
 ### Program Output
+===== SENDING NOTIFICATIONS =====
+Channel: SMS | Recipient: 0241234567 | Message: KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK... | Cost: GHS 0.10
+Channel: Email | Recipient: student@gmail.com | Message: Welcome to the Student Notific... | Cost: GHS 0.00
+Channel: Push Notification | Recipient: tok_12345678 | Message: You have a new notification. | Cost: GHS 0.00
+Notification failed: Invalid recipient.
+
+Total Notification Cost: GHS 0.10
+
+===== SCHEDULING NOTIFICATIONS =====
+SMS scheduled for 28-12-2026 10:00 AM
+Email scheduled for 28-12-2026 10:00 AM
+
+Process finished with exit code 0
+
 ### In Your README
+'Notification' is abstract; cannot be instantiated
+This happens because an abstract class cannot be instantiated directly. The Notification class contains abstract methods such as getChannel(), isValidRecipient(), and getCost(), which do not have implementations in the parent class.
+
+The Notification class is abstract because all notification types share common properties and behaviour. These include the recipient, message, constructor, getter methods, and the send() method. By placing these shared features in one abstract class, code duplication is reduced while each subclass is required to implement its own notification-specific behaviour.
+On the other hand, Schedulable is an interface because it defines a behaviour that certain notification types must support, rather than providing their common state or general notification functionality.
 
 ## AI Tool Declaration
-[Explain whether you used AI tools and how.]
+I used ChatGPT as an AI tool during this assignment.
+It was used to explain some object-oriented concepts, provide guidance on Java syntax, help identify and troubleshoot logical and compile-time errors and overall understanding of the assignment given. 

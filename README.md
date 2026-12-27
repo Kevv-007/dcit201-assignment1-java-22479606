@@ -103,8 +103,45 @@ Therefore, when an attempt is made to override this method in the `Taxi` class, 
 
 ## Question 3: Polymorphism
 ### How to Run
+Navigate into the q3-polymorphism folder and run:
+
+```bash
+javac *.java
+java PayrollTest
+```
+
 ### Program Output
+===== STAFF PAYROLL SYSTEM =====
+Staff ID: EMP001 | Name: Kwame Mensah | Role: Salaried | Pay: GHS 3000.00
+--------------------------------
+Staff ID: EMP002 | Name: Ama Boateng | Role: Hourly | Pay: GHS 3800.00
+--------------------------------
+Staff ID: EMP003 | Name: Kojo Asante | Role: Commission | Pay: GHS 2500.00
+--------------------------------
+Staff ID: EMP004 | Name: Akosua Owusu | Role: Intern | Pay: GHS 1200.00
+--------------------------------
+Total Payroll: GHS 10500.00
+10% Bonus: GHS 380.00
+15% Bonus: GHS 570.00
+
+===== EMPLOYEE DESCRIPTIONS =====
+Kwame Mensah is a salaried employee.
+Ama Boateng works 180.0 hours.
+Kojo Asante made GHS 10000.0 in sales.
+Akosua Owusu receives a fixed monthly stipend.
+
+Process finished with exit code 0
+
 ### In Your README
+Compile-Time Polymorphism
+This is achieved through method overloading. It occurs when multiple methods have the same name but different parameter lists.
+In this project, the Payroll class contains:
+calculateBonus(Employee employee) – Calculates a 10% bonus.
+calculateBonus(Employee employee, double percent) – Calculates a bonus using a specified percentage.
+
+Runtime Polymorphism 
+This is achieved through method overriding. Subclasses provide their own implementations of inherited methods.
+In this project, HourlyEmployee and CommissionEmployee override calculatePay(), while the employee subclasses override getRole().
 
 ## Question 4: Abstraction
 ### How to Run

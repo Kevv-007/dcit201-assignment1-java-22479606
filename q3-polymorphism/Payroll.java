@@ -1,4 +1,3 @@
-
     //Name: Asare Kevin Sintim
     //Student ID: 22479606
     //Question: 3 - Polymorphism

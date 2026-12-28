@@ -1,6 +1,6 @@
-// Name: Kevin Asare Sintim
-// Student ID: 22479606
-// Question 2: Inheritance (test program)
+    // Name: Kevin Asare Sintim
+    // Student ID: 22479606
+    // Question 2: Inheritance (test program)
 
 public class VehicleTest {
 
